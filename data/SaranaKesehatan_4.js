@@ -1,0 +1,1 @@
+var json_SaranaKesehatan_4 = {"type":"FeatureCollection","name":"SaranaKesehatan_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Pustu Desa Maritengngae"},"geometry":{"type":"Point","coordinates":[119.586469687169682,-3.959847478524623]}}]}
